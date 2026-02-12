@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Home</title>
+</head>
+<body>
+    <h1>Кош келдын брат</h1>
+    <form action="{{ url_for('index') }}" method="POST">
+        <input type="text" placeholder="Ваше имя" name="name">
+        <input type="password" placeholder="Ваш пароль" name="password">
+        <input type="submit">
+    </form>
+</body>
+</html>
